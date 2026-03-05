@@ -1,0 +1,239 @@
+/* *{
+    text-align: center;
+}
+
+#mainTopic{
+    color: blue;
+}
+
+h1 , h3 , h5{
+    font-family: georgia;
+}
+
+.para{
+    color: white;
+    background-color: cornflowerblue;
+}
+
+div button{
+    background-color: purple;
+    color: azure;
+}
+
+button:hover{
+    background-color: yellow;
+    color: blue;
+}
+
+p:nth-of-type(2n+1){
+   color: yellow; 
+}
+h1::first-letter{
+    color: red;
+}
+
+input[type="checkbox"]:checked + label{
+    color: darkgreen;
+    font-weight: bold;
+} */
+
+
+/* .main{
+    background-color: white;
+    height: 200px;
+    width: 70px;
+    border: 2px solid black;
+    background-color: rgb(43, 43, 43);
+    border-radius: 10px;
+    align-content: center;
+
+}
+.red{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: red;
+    border-radius: 50%;
+}
+.yellow{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+.green{
+    height: 50px;
+    width: 50px;
+    border: 2px solid black;
+    margin: 10px;
+    background-color: green;
+    border-radius: 50%;
+} */
+/* .first{
+    height: 150px;
+    width: 300px;
+    background-color: grey;
+    border: 5px black dotted ;
+    margin-top: 20px;
+    margin-right: 1em;
+    margin-bottom: 40px;
+    margin-left: 2em;
+    padding: 1em;
+ }
+
+.div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+ }
+
+li{
+    display:inline;
+
+ } */
+
+
+ /*div{
+    height: 100px;
+    width: 100px;
+    background-color:green;
+    opacity: 0.5;
+    text-align: center;
+    border: 3px solid black;
+    box-shadow: 2px 4px 5px rgb(123, 242, 204);
+    margin: 20px;
+    align-content: center;
+    display: inline-block;
+    /* background-image: url("background.jpg"); */
+    /* background-size: cover; 
+}*/
+
+/* #static{
+    background-color: yellow;
+    position: static;
+
+}
+
+#Relative{
+    background-color: cornflowerblue;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+
+#absolute{
+    background-color: cornflowerblue;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+#fixed{
+    background-color: cornflowerblue;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+}*/
+
+/* #face{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(236, 166, 60);
+    border-radius: 50%;
+    border: 2px solid  black;
+
+}
+.mouth{
+    width: 200px;
+    height: 80px;
+    background-color: rgb(222, 62, 62);
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    position: absolute;
+    top: 250px;
+    left: 110px;
+    border: 2px solid white;
+}
+
+.left , .right{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+    display: inline-block;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    
+}
+
+.right{
+    position: absolute;
+    top: 100px;
+    left: 250px;
+}
+.tongue{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 0 0 50% 50%;
+    position: absolute;
+    top: 275px;
+    left: 160px;
+    border: 2px solid white;
+    border-top: none;
+} */
+
+/* body{
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+#outer{
+    width: 400px;
+    height: 400px;
+    border: 3px rgb(59, 157, 94) solid;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+    align-items: center;
+}
+
+.inner{
+    width: 100px;
+    height: 100px;
+    background-color: grey;
+    align-content: center;
+    text-align: center;
+    font-size: 50px;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+#navbar{
+    height: 50px;
+    width: 900px;
+    background-color: pink;
+    border: 2px solid rgb(90, 151, 136);
+    border-radius: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-content: center;
+    justify-content: space-between; 
+}
+
+.content{
+    height: 50px;
+    width: 80px;
+    font-size: 24px;
+    margin-left: 5px;
+    line-height: 50px;
+    border-radius: 10px;
+} /* 
